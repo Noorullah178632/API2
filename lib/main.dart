@@ -1,7 +1,4 @@
-import 'package:api2/api3.dart';
-import 'package:api2/api4.dart';
-import 'package:api2/hard_api.dart';
-import 'package:api2/normail_api.dart';
+import 'package:api2/post1.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -19,7 +16,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: Api4(),
+      home: Post1(),
     );
   }
 }
